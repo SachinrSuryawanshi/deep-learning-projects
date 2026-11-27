@@ -1,3 +1,6 @@
+# Dataset files
+02-CNN-Binary-Classification/data/
+
 # Virtual environments
 .venv/
 venv/
@@ -8,6 +11,3 @@ __pycache__/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
-
-# Dataset files
-02-CNN-Binary-Classification/data/

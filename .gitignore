@@ -11,3 +11,6 @@ __pycache__/
 
 # Project 02 datasets
 02-CNN-Binary-Classification/data/
+
+# TensorBoard generated logs
+logs/
